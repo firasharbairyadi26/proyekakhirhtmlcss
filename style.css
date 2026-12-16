@@ -1,0 +1,288 @@
+.body{
+    background-color: #840000;
+    font-family: 'Arial', sans-serif;
+}
+
+
+                                 /* pengantar */
+
+.pengantar-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+
+ .fotopengantar img {
+ margin: 10px;
+ margin-bottom: 20px;
+ width: 180px;
+ height: 240px;
+ border-radius: 70px;
+ object-fit: cover;
+ padding: 10px;
+}
+
+h1 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+
+
+                                        /* about */
+
+
+          
+.about {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.about-content {
+    width: 62%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: flex;
+    margin-top: 100px;
+    text-align: center;
+    color: #840000;
+    border: 2px solid #fff;
+    border-radius: 70px;
+    background-color: beige;
+}
+
+.fotoabout img {
+ margin: 10px;
+ margin-bottom: 20px;
+ width: 180px;
+ height: 240px;
+ border-radius: 70px;
+ object-fit: cover;
+ padding: 10px;
+}
+
+h2 {
+    color: #840000;
+    margin-bottom: 20px;
+}
+
+.paragraf-about {
+    color: #840000;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: justify;
+    padding: 20px;
+}
+
+
+
+                                      /* skilll */
+
+
+
+.skill {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.skill-content {
+    width: 62%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    text-align: center;
+    color: #840000;
+    border: 2px solid #fff;
+    border-radius: 70px;
+    background-color: beige;
+}
+
+.foto-aplikasi img {
+ margin: 10px;
+ margin-bottom: 20px;
+ width: 150px;
+ height: 150px;
+ border-radius: 70px;
+ object-fit: cover;
+ padding: 10px;
+ background-color: #004484;
+}
+
+h3{
+    margin-top: 40px;
+   font-size: 30px;
+}
+
+.paragraf-skill {
+    color: #840000;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align:center;
+    padding: 40px;
+}
+
+
+                                       
+                                       /* sertif */
+
+.sertifikat {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.sertifikat-content {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    text-align: center;
+    color: #840000;
+    border: 2px solid #fff;
+    border-radius: 70px;
+    background-color: beige;
+}
+
+.foto-sertifikat img {
+ margin: 10px;
+ margin-bottom: 20px;
+ width: 300px;
+ height: 200px;
+ object-fit: cover;
+ padding: 10px;
+ background-color: #004484;
+}
+
+h4{
+    margin-top: 40px;
+   font-size: 30px;
+}
+
+                                     /* portofolio */
+
+
+.portofolio {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.portofolio-content {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    text-align: center;
+    color: #840000;
+    border: 2px solid #fff;
+    border-radius: 70px;
+    background-color: beige;
+}
+
+.foto-portofolio img {
+ margin: 10px;
+ margin-bottom: 20px;
+ width: 200px;
+ height: 400px;
+ object-fit: cover;
+ padding: 10px;
+ background-color: #004484;
+}
+
+h5{
+    margin-top: 40px;
+   font-size: 30px;
+}
+
+.paragraf-portofolio {
+    color: #840000;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align:center;
+    padding: 40px;
+}
+
+
+                                      /* kontak */
+
+
+
+.Kontak {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.Kontak-content {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    text-align: center;
+    color: #840000;
+    border: 2px solid #fff;
+    border-radius: 70px;
+    background-color: beige;
+}
+
+.foto-Kontak img {
+ margin: 10px;
+ margin-bottom: 20px;
+ width: 200px;
+ height: 400px;
+ object-fit: cover;
+ padding: 10px;
+}
+
+h6{
+    margin-top: 30px;
+   font-size: 30px;
+}
+
+.Kontak-text {
+    color: #840000;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align:center;
+    padding: 40px;
+}
